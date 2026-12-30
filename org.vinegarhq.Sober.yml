@@ -42,8 +42,8 @@ modules:
     sources:
       - type: archive
         # *** The notice applies to the binaries we distribute. See: https://sober.vinegarhq.org/notice.txt
-        url: https://sober.vinegarhq.org/artifacts/2026-12-29_536076f/582c0ac848fa1129a397d68285f88b50f80af3b8bf0d45bf0f4457b489c6a636/sober-binaries-unified.tar.zst
+        url: https://sober.vinegarhq.org/artifacts/2026-12-30_72d787a/454ec2923eeac5b5a338a4fde57df01d9d176e09885339e3e86bf3adb1ff9399/sober-binaries-unified.tar.zst
         strip-components: 1
-        sha256: 582c0ac848fa1129a397d68285f88b50f80af3b8bf0d45bf0f4457b489c6a636
+        sha256: 454ec2923eeac5b5a338a4fde57df01d9d176e09885339e3e86bf3adb1ff9399
         only-arches:
           - x86_64
